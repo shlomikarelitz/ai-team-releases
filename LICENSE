@@ -32,46 +32,72 @@ you more rights for that component than this agreement does, that license applie
 
 4. AI vendors and other services
 The Software works with tools and services of other companies (for example Anthropic, OpenAI, Google,
-GitHub, OpenCode, Kiro, Tailscale) through their own programs and your own accounts. You need your own
-accounts and subscriptions, their terms and privacy policies apply to your use, and you are
-responsible for complying with them and for any fees or usage limits. The Licensor is not affiliated
-with or endorsed by these companies, does not control their services and is not responsible for them.
-Their names and marks belong to their owners.
+GitHub, OpenCode, Kiro, Tailscale) through their own unmodified programs, which you install, and your
+own accounts with them. The Software does not ask for, collect or store the passwords or sign-in
+tokens of those accounts; you sign in through each company's own program.
+(a) You need your own accounts and subscriptions. Their terms, usage policies and privacy policies
+    apply to your use, including any rules about automated or unattended use, use through other
+    software, usage limits and sharing of accounts. You are responsible for complying with them and
+    for any fees.
+(b) Those companies may change their programs, terms, limits or interfaces, or limit or suspend your
+    account, at any time. Some features of the Software (for example showing remaining quota) may
+    rely on interfaces that those companies do not document or guarantee, and may stop working. The
+    Licensor is not responsible for any such change, limit or suspension.
+(c) The Licensor is not affiliated with, sponsored or endorsed by any of these companies, does not
+    control their services and is not responsible for them. Their names and marks are trademarks of
+    their owners and are used only to identify the services the Software works with.
 
 5. AI agents act on your computer
 The Software runs AI agents that can read, change and delete files and run commands, according to the
 permissions you choose. AI output can be wrong or harmful. You are responsible for the permissions you
-grant, for reviewing what the agents do and produce, and for keeping backups.
+grant, for reviewing what the agents do and produce, and for keeping backups. As between you and the
+Licensor, the output the agents produce for you is yours; it may resemble material of others, and you
+are responsible for checking that you may use it.
 
-6. Privacy and reports
-PRIVACY.md describes what data the Software handles. A problem report is sent only when you choose to
-send it; you allow the Licensor to use it to investigate and fix problems and to improve the Software.
+6. Privacy and problem reports
+PRIVACY.md describes what data the Software handles and how you can exercise your rights. A problem
+report is sent only when you choose to send it. By sending one you allow the Licensor to store it and
+to use it to investigate and fix problems and to improve the Software, including by having it
+processed by third-party AI services as described in PRIVACY.md. Do not put other people's personal
+data or confidential information in a report.
 
-7. Updates
+7. Age, export and lawful use
+You must be at least 18 years old, or have the consent of a parent or legal guardian, and you must
+meet the minimum age set by each AI service you use. You may not use the Software in breach of any
+law, including export control and sanctions laws that apply to you.
+
+8. Updates
 The Licensor may, but need not, provide updates. This agreement applies to them unless they come with
 other terms.
 
-8. No warranty
+9. No warranty
 TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT
 WARRANTY OF ANY KIND, EXPRESS, IMPLIED OR STATUTORY, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS
 FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT, AND ANY WARRANTY THAT IT WILL BE UNINTERRUPTED,
 SECURE OR ERROR-FREE.
 
-9. Limitation of liability
+10. Limitation of liability
 TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR IS NOT LIABLE FOR ANY INDIRECT, INCIDENTAL,
 SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR LOSS OF DATA, CODE, PROFITS, REVENUE,
 GOODWILL OR BUSINESS, ARISING FROM THE SOFTWARE OR THIS AGREEMENT, EVEN IF ADVISED OF THE POSSIBILITY.
 THE LICENSOR'S TOTAL LIABILITY IS LIMITED TO THE AMOUNT YOU PAID THE LICENSOR FOR THE SOFTWARE IN THE
 12 MONTHS BEFORE THE CLAIM, OR, IF YOU PAID NOTHING, 100 NEW ISRAELI SHEKELS.
-Nothing in this agreement limits liability or consumer rights that cannot be limited by law.
+These limits reflect that the Software is provided free of charge or for a low price, that it runs
+third-party AI agents with the permissions you choose, and that you control your files and backups.
+They do not apply to liability for death or personal injury caused by negligence, for fraud, or for
+harm caused intentionally or by gross negligence, nor to any other liability or consumer right that
+cannot be limited or excluded under the law that applies to you.
 
-10. Termination
+11. Termination
 This license lasts until terminated. It ends automatically if you break its terms. You may end it at
 any time by uninstalling the Software. When it ends, you must stop using the Software and delete your
-copies. Sections 2 to 5 and 8 to 11 survive.
+copies. Sections 2 to 6 and 9 to 12 survive.
 
-11. Governing law and general terms
-The laws of the State of Israel govern this agreement, without regard to conflict-of-law rules, and
-the competent courts in Israel have exclusive jurisdiction, except where mandatory law gives you other
-rights. If a provision is unenforceable, the rest stays in effect. A failure to enforce a right is not
-a waiver of it. This is the whole agreement about the Software. The English text is the binding one.
+12. Governing law and general terms
+The laws of the State of Israel govern this agreement, without regard to conflict-of-law rules. A
+dispute arising from it is decided by the court in Israel that has jurisdiction under Israeli law. If
+you are a consumer, this section does not take away the protection of the mandatory laws of the
+country where you live, or any right those laws give you to bring a claim in the courts of that
+country. If a provision is unenforceable, the rest stays in effect. A failure to enforce a right is
+not a waiver of it. This is the whole agreement about the Software. The English text is the binding
+one; the Hebrew summary in LICENSE.he.md is for convenience.
