@@ -2,7 +2,7 @@
      The links below expect copies of LICENSE, LICENSE.he.md, PRIVACY.md and THIRD-PARTY-NOTICES.txt there. -->
 ## License and privacy
 
-AI TEAM is **proprietary, closed-source software**. Copyright (c) 2026 the AI TEAM authors. All rights reserved.
+AI TEAM is **proprietary, closed-source software**. Copyright (c) 2026 Shlomo Karelitz. All rights reserved.
 
 Downloading, installing or using it is subject to the [end-user license agreement](LICENSE) ([Hebrew summary](LICENSE.he.md)). You may install and use it; you may not redistribute or resell it. Third-party components keep their own licenses ([notices](THIRD-PARTY-NOTICES.txt)).
 

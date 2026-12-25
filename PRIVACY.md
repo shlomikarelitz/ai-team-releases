@@ -8,7 +8,7 @@ AI TEAM runs on your computer. It has no telemetry, analytics or advertising, an
 
 ## Who is responsible
 
-This notice is given by the AI TEAM licensor named in the license agreement (`LICENSE`), here called the operator. The operator decides how problem reports are handled. What stays on your computer is under your control. What you send to an AI vendor through its program is handled by that vendor under its own privacy policy.
+This notice is given by Shlomo Karelitz, a private individual in Israel and the AI TEAM licensor named in the license agreement (`LICENSE`), here called the operator. The operator decides how problem reports are handled. What stays on your computer is under your control. What you send to an AI vendor through its program is handled by that vendor under its own privacy policy.
 
 ## AI vendors
 
@@ -77,7 +77,7 @@ Contact: use "Report a problem" in the app (the report reaches the operator only
 AI TEAM רצה במחשב שלך. אין בה טלמטריה, ניתוח שימוש או פרסום, ואין חשבון AI TEAM. מידע יוצא מהמחשב רק במקרים שלהלן.
 
 ### מי אחראי
-את ההודעה הזאת נותן בעל הרישיון של AI TEAM ששמו מופיע בהסכם הרישיון (`LICENSE`), שנקרא כאן המפעיל. המפעיל קובע איך מטפלים בדיווחים על תקלות. מה שנשאר במחשב שלך נמצא בשליטתך. מה שנשלח לספק AI דרך התוכנה שלו מטופל אצל אותו ספק לפי מדיניות הפרטיות שלו.
+את ההודעה הזאת נותן שלמה קרליץ (Shlomo Karelitz), אדם פרטי בישראל ובעל הרישיון של AI TEAM לפי הסכם הרישיון (`LICENSE`), שנקרא כאן המפעיל. המפעיל קובע איך מטפלים בדיווחים על תקלות. מה שנשאר במחשב שלך נמצא בשליטתך. מה שנשלח לספק AI דרך התוכנה שלו מטופל אצל אותו ספק לפי מדיניות הפרטיות שלו.
 
 ### ספקי ה-AI
 העבודה מול ספקי ה-AI (כגון Anthropic, OpenAI, Google, GitHub, OpenCode ו-Kiro) נעשית דרך תוכנת שורת הפקודה של כל ספק וההתחברות שלך אצלו. AI TEAM לא אוספת סיסמאות או אסימוני התחברות. מה שכתבת, והקבצים ופלט הפקודות שהסוכנים קוראים, נשלחים לספק שהסוכן שלו עובד, לפי התנאים ומדיניות הפרטיות שלו. בקשה אחת יכולה להתחלק בין כמה ספקים. חלק מזה רץ ברקע, למשל הערות קצרות על הפרויקט שנאספות פעם אחת לכל תיקייה. אפשר לכבות סוכנים במסך החשבונות.
